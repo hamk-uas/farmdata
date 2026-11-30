@@ -19,49 +19,55 @@ Image public domain.
 
  
 By DrBob at the English-language Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/17916048 
-2. RGB-kuvista monikanavaisiin satelliittikuviin
+
+## 2. RGB-kuvista monikanavaisiin satelliittikuviin
 Tavallinen valokuva sisältää kolme värikanavaa, mutta satelliitit mittaavat heijastunutta säteilyä useilla eri aallonpituusalueilla.
 Esimerkiksi Sentinel-2-satelliitin aineisto sisältää muun muassa:
-•	punaisen kaistan (B04)
-•	lähi-infrapunakaistan (B08)
-•	lyhytaaltoisen infrapunakaistan (B11)
+-	punaisen kaistan (B04)
+-	lähi-infrapunakaistan (B08)
+-	lyhytaaltoisen infrapunakaistan (B11)
 Näiden avulla voidaan muodostaa indeksikuvia, jotka kertovat enemmän kasvillisuudesta ja kosteudesta kuin tavallinen RGB-kuva.
  
 Schmitt, B., Souidi, Z., Duquesnoy, F. et al. From RGB camera to hyperspectral imaging: a breakthrough in Neolithic rock painting analysis. Herit Sci 11, 91 (2023). https://doi.org/10.1186/s40494-023-00940-5. Creative Commons Attribution 4.0 International License.
-3. Hyperspektrikuvauksen perusidea
+
+## 3. Hyperspektrikuvauksen perusidea
 RGB-kuvissa on kolme kanavaa, mutta hyperspektrikuvauksessa kanavia voi olla kymmeniä tai jopa satoja.
 Jokaiselle pikselille syntyy tällöin spektrinen sormenjälki, jonka avulla voidaan tunnistaa esimerkiksi:
-•	kasvillisuuden kuntoa
-•	kosteutta
-•	maaperää
-•	vesialueita
-•	erilaisia kasvilajeja
+- kasvillisuuden kuntoa
+- kosteutta
+- maaperää
+- vesialueita
+- erilaisia kasvilajeja
 Hyperspektrikuvauksen etuna on kyky erottaa toisistaan kohteita, jotka näyttävät tavallisessa RGB-kuvassa samanlaisilta.
-4. Copernicus Browser ja satelliittiaineistojen lataaminen
+
+## 4. Copernicus Browser ja satelliittiaineistojen lataaminen
 Tunnilla haettiin Sentinel-aineistoa Copernicus Browser -palvelusta ja ladattiin yksittäisiä kaistoja jatkokäsittelyä varten. Lisäksi harjoiteltiin alueen rajaamista monikulmion avulla. Monikulmio piirrettiin Copernicus Browserissa ja sen koordinaatit kopioitiin GeoJSON-muotoon Python-analyysiä varten. 
 
-5. NDVI-indeksi kasvillisuuden kuvaamiseen
+## 5. NDVI-indeksi kasvillisuuden kuvaamiseen
 Python-harjoituksessa luettiin Sentinel-2:n punainen (B04) ja lähi-infrapunakaista (B08) ja laskettiin niistä NDVI-indeksi:
 NDVI:tä käytetään kasvillisuuden elinvoimaisuuden arviointiin.
 Yleisiä tulkintoja:
-•	lähellä 1 → voimakas ja terve kasvillisuus
-•	noin 0 → paljas maa
-•	negatiivinen → vesi tai muu kasviton pinta
+- lähellä 1 → voimakas ja terve kasvillisuus
+- noin 0 → paljas maa
+- negatiivinen → vesi tai muu kasviton pinta
 NDVI laskettiin rasterimuotoisesta satelliittikuvasta ja tallennettiin omaksi GeoTIFF-tiedostokseen. 
-6. NDMI-indeksi kosteuden arviointiin
+
+## 6. NDMI-indeksi kosteuden arviointiin
 Lisäksi laskettiin NDMI (Normalized Difference Moisture Index) käyttäen lähi-infrapuna- ja SWIR-kaistoja:
 NDMI kuvaa kasvillisuuden ja maan kosteutta.
-•	korkeat arvot → kosteampi kasvillisuus tai maaperä
-•	matalat arvot → kuivempi kasvillisuus tai maaperä
+-korkeat arvot → kosteampi kasvillisuus tai maaperä
+matalat arvot → kuivempi kasvillisuus tai maaperä
 NDMI-indeksi visualisoitiin kuvana ja tallennettiin myöhempää analyysiä varten. 
 
-7. Pellon rajaaminen ja keskiarvojen laskeminen
+## 7. Pellon rajaaminen ja keskiarvojen laskeminen
 Harjoituksessa rajattiin Mustialan alueelta yksittäinen pelto käyttäen Copernicus Browserista saatua monikulmiota.
 Rajatun alueen sisältä:
-•	leikattiin NDVI-rasteri
-•	poimittiin pellon pikseliarvot
-•	laskettiin keskimääräinen NDVI
+- leikattiin NDVI-rasteri
+- poimittiin pellon pikseliarvot
+- laskettiin keskimääräinen NDVI
+
 Esimerkkialueelle saatiin keskimääräiseksi NDVI-arvoksi noin 0,40. 
+
 Tämä menetelmä mahdollistaa esimerkiksi:
 •	lohkojen välisen vertailun
 •	kasvuston kehityksen seurannan
