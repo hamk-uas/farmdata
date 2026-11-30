@@ -7,7 +7,7 @@ The assignment is divided into two parts, but they should be completed in the sa
 
 ## Assignment 1
 
-Using the frequency band images B04, B08, B8A and B11 provided in the assets folder, calculate the vegetation index NDVI and moisture index NDMI in Google Colab. Next, determine how to isolate a specific field area in Mustiala and calculate the average NDVI and NDMI values for that field.
+Using the frequency band images B04, B08, B8A and B11 provided in the assets folder (https://github.com/hamk-uas/farmdata/tree/main/2026/assets), calculate the vegetation index NDVI and moisture index NDMI in Google Colab. Next, determine how to isolate a specific field area in Mustiala and calculate the average NDVI and NDMI values for that field.
 
 Tip: You can obtain the polygon required to define the field area, for example, from the Copernicus Browser using the polygon drawing tool. Use the coordinate copy function to transfer the polygon coordinates.
 
