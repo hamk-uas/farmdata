@@ -10,7 +10,7 @@ Digitaalinen kuva koostuu pikseleistä. Jokaisella pikselillä on numeerinen arv
 Näyttö (esim. tietokoneen tai puhelimen) muodostaa lopullisen kuvan yhdistämällä nämä kolme kanavaa jokaisessa pikselissä. Kun kanavia tarkastellaan erikseen, voidaan nähdä miten eri kohteet heijastavat eri aallonpituuksia.
 Tämä ajattelutapa toimii perustana myös satelliittikuvien käsittelylle.
 
- 
+![](assets/Luento5-Kuva1.png) \
 Nishidate, I., Maeda, T., Niizeki, K., & Aizu, Y. (2013). Estimation of Melanin and Hemoglobin Using Spectral Reflectance Images Reconstructed from a Digital RGB  
 
 Image by the Wiener Estimation Method. Sensors, 13(6), 7902-7915. https://doi.org/10.3390/s130607902. Creative Commons Attribution license (http://creativecommons.org/licenses/by/3.0/)
