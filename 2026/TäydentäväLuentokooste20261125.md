@@ -1,4 +1,4 @@
-# Luentokooste: Digitaaliset kuvat, värikanavat, hyperspektrikuvaus ja satelliittiaineistojen analysointi Pythonilla
+# Luentokooste 25.11.2026: Digitaaliset kuvat, värikanavat, hyperspektrikuvaus ja satelliittiaineistojen analysointi Pythonilla
 Luentokerralla tutustuttiin siihen, miten digitaaliset kuvat muodostuvat, miten satelliittikuvien eri väri- ja aallonpituuskaistoja voidaan tarkastella erikseen sekä miten kaukokartoitusaineistoja voidaan hyödyntää käytännön maataloussovelluksissa. Lisäksi harjoiteltiin Pythonin käyttöä satelliittikuvien ja konedatan analysoinnissa. 
 
 ## 1. Digitaalisen kuvan muodostuminen
