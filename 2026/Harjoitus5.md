@@ -5,7 +5,7 @@ Annettu [luennolla 25.11.2026](Luennot.md#5-luento-25112026).
 Tehtävä on jaettu kahteen osaan, mutta ne kannattaa tehdä samaan Colab-tiedostoon.
 
 ## Tehtävä 1
-Laske assets-kansiossa annettujen taajuskaistakuvien B04, B08, B8A ja B11 avulla kasvillisuusindeksi NDVI ja kosteusindeksi NDMI Colabissa. Tutki seuraavaksi, miten saat rajattua jonkin tietyn Mustialan pellon alueen ja laske sen osan keskimäärinen NDVI ja NDMI.
+Laske assets-kansiossa (https://github.com/hamk-uas/farmdata/tree/main/2026/assets) annettujen taajuskaistakuvien B04, B08, B8A ja B11 avulla kasvillisuusindeksi NDVI ja kosteusindeksi NDMI Colabissa. Tutki seuraavaksi, miten saat rajattua jonkin tietyn Mustialan pellon alueen ja laske sen osan keskimäärinen NDVI ja NDMI.
 
 Vinkki: Pellon alueen määrittämiseen tarvittavan polygonin eli monikulmion saa esim. Copernicus palvelussa viisikulmiotyökalulla (käytä kynää ja koorindaatit kopiointipainikkeella.
 
