@@ -1,7 +1,9 @@
 # Luentokooste 25.11.2026: Digitaaliset kuvat, värikanavat, hyperspektrikuvaus ja satelliittiaineistojen analysointi Pythonilla
-Luentokerralla tutustuttiin siihen, miten digitaaliset kuvat muodostuvat, miten satelliittikuvien eri väri- ja aallonpituuskaistoja voidaan tarkastella erikseen sekä miten kaukokartoitusaineistoja voidaan hyödyntää käytännön maataloussovelluksissa. Lisäksi harjoiteltiin Pythonin käyttöä satelliittikuvien ja konedatan analysoinnissa. 
+
+Luentokerralla tutustuttiin siihen, miten digitaaliset kuvat muodostuvat, miten satelliittikuvien eri väri- ja aallonpituuskaistoja voidaan tarkastella erikseen sekä miten kaukokartoitusaineistoja voidaan hyödyntää käytännön maataloussovelluksissa. Lisäksi harjoiteltiin Pythonin käyttöä satelliittikuvien ja konedatan analysoinnissa.
 
 ## 1. Digitaalisen kuvan muodostuminen
+
 Digitaalinen kuva koostuu pikseleistä. Jokaisella pikselillä on numeerinen arvo, joka kuvaa sen väriä. Tavallisissa näytöissä kuva muodostetaan kolmesta värikanavasta:
 - Red (R)
 - Green (G)
@@ -16,16 +18,17 @@ Nishidate, I., Maeda, T., Niizeki, K., & Aizu, Y. (2013). Estimation of Melanin 
 ![](assets/Luento5-Kuva2.png) \
 Image public domain.
 
-
-![](assets/Luento5-Kuva3.png) \
-By DrBob at the English-language Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/17916048 
+![](assets/Luento5-Kuva3.jpg) \
+By DrBob at the English-language Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/17916048
 
 ## 2. RGB-kuvista monikanavaisiin satelliittikuviin eli hyperspektrikuvat
+
 Tavallinen valokuva sisältää kolme värikanavaa, mutta satelliitit mittaavat heijastunutta säteilyä useilla eri aallonpituusalueilla.
 Esimerkiksi Sentinel-2-satelliitin aineisto sisältää muun muassa:
--	punaisen kaistan (B04)
--	lähi-infrapunakaistan (B08)
--	lyhytaaltoisen infrapunakaistan (B11)
+- punaisen kaistan (B04)
+- lähi-infrapunakaistan (B08)
+- lyhytaaltoisen infrapunakaistan (B11)
+
 Näiden avulla voidaan muodostaa indeksikuvia, jotka kertovat enemmän kasvillisuudesta ja kosteudesta kuin tavallinen RGB-kuva.
 
 ![](assets/Luento5-Kuva4.png) \
@@ -38,20 +41,22 @@ Jokaiselle pikselille syntyy tällöin spektrinen sormenjälki, jonka avulla voi
 - maaperää
 - vesialueita
 - erilaisia kasvilajeja
+
 Hyperspektrikuvauksen etuna on kyky erottaa toisistaan kohteita, jotka näyttävät tavallisessa RGB-kuvassa samanlaisilta.
 
 ## 3. Copernicus Browser ja satelliittiaineistojen lataaminen
-Tunnilla haettiin Sentinel-aineistoa Copernicus Browser -palvelusta ja ladattiin yksittäisiä kaistoja jatkokäsittelyä varten. Lisäksi harjoiteltiin alueen rajaamista monikulmion avulla. Monikulmio piirrettiin Copernicus Browserissa ja sen koordinaatit kopioitiin GeoJSON-muotoon Python-analyysiä varten. 
+
+Tunnilla haettiin Sentinel-aineistoa Copernicus Browser -palvelusta ja ladattiin yksittäisiä kaistoja jatkokäsittelyä varten. Lisäksi harjoiteltiin alueen rajaamista monikulmion avulla. Monikulmio piirrettiin Copernicus Browserissa ja sen koordinaatit kopioitiin GeoJSON-muotoon Python-analyysiä varten.
 
 ## 4. NDVI-indeksi kasvillisuuden kuvaamiseen ja NDMI-indeksi kosteuden kuvaamiseen
+
 NDVI:n kaava on NDVI = (NIR - Red)/(NIR + Red).
 Python-harjoituksessa luettiin Sentinel-2:n punainen (B04) ja lähi-infrapunakaista (B08) ja laskettiin niistä NDVI-indeksi:
-NDVI:tä käytetään kasvillisuuden elinvoimaisuuden arviointiin. 
+NDVI:tä käytetään kasvillisuuden elinvoimaisuuden arviointiin.
 Yleisiä tulkintoja:
 - lähellä 1 → voimakas ja terve kasvillisuus
 - noin 0 → paljas maa
 - negatiivinen → vesi tai muu kasviton pinta
-
 
 NDMI:n kaava on NDMI = (B08 - B11)/(B08 + B11)
 Lisäksi laskettiin NDMI (Normalized Difference Moisture Index) käyttäen lähi-infrapuna- ja SWIR-kaistoja:
@@ -62,14 +67,16 @@ NDMI kuvaa kasvillisuuden ja maan kosteutta.
 NDVI ja NDMI laskettiin rasterimuotoisesta satelliittikuvasta ja tallennettiin omiksi GeoTIFF-tiedostoikseen.
 
 ### Python esimerkki
-**Tässä esimerkissä oletetaan, että olet ladannut assets kansiosta löytyvät satelliittikuvat 2026-08-21-B04.tiff, 2026-08-21-B08.tiff, 2026-08-21-B8A.tiff ja 2026-08-21-B11.tiff.
+
+**Tässä esimerkissä oletetaan, että olet ladannut `assets`-kansiosta löytyvät satelliittikuvat `2026-08-21-B04.tiff`, `2026-08-21-B08.tiff`, `2026-08-21-B8A.tiff` ja `2026-08-21-B11.tiff`.
 Minulla ne olivat eri nimisinä, joten jos toistat harjoituksen, muista kertoa oikeat nimet prompteissa.**
 
-Prompti. 
+Prompti:
 > Minulla on tiedostot B04.tiff, B08.tiff ja B11.tiff, jotka sisältävät vastaavat kaistat sentinel 2 satelliittikuvista. Lasketaan niistä NDVI ja NDMI
-antoi seuraavan koodin, joka laski kuvista pyydetyt indeksit omiksi tiedostoikseen.
 
-```
+Tämä antoi seuraavan koodin, joka laski kuvista pyydetyt indeksit omiksi tiedostoikseen:
+
+```python
 import rasterio
 import numpy as np
 
@@ -111,9 +118,9 @@ with rasterio.open("NDMI.tif", "w", **profile) as dst:
 print("NDVI ja NDMI tallennettu.")
 ```
 
-Lisäksi sain visualisointia varten koodin.
+Lisäksi sain visualisointia varten koodin:
 
-```
+```python
 import matplotlib.pyplot as plt
 
 plt.figure(figsize=(12,5))
@@ -141,16 +148,17 @@ Tässä olen vielä pyytänyt kuvan dimensioita ja vasemman ylänurkan arvoja ha
 ![](assets/Luento5-Kuva6.png)
 
 ### Luennolla aloitettu harjoitus
+
 Laske annettujen taajuskaistakuvien avulla NDVI ja kosteusindeksi NDMI Colabissa. Tutki seuraavaksi, miten saat rajattua jonkin tietyn Mustialan pellon alueen ja laske sen osan keskimäärinen NDVI ja NDMI.
-Vinkki: Pellon alueen määrittämiseen tarvittavan polygonin eli monikulmion saa esim. Copernicus palvelussa viisikulmiotyökalulla (käytä kynää ja koorindaatit kopiointipainikkeella.
+Vinkki: Pellon alueen määrittämiseen tarvittavan polygonin eli monikulmion saa esim. Copernicus palvelussa viisikulmiotyökalulla (käytä kynää) ja koordinaatit kopiointipainikkeella.
 
 ![](assets/Luento5-kuva7.png)
 
-Copernicuksesta poimitulla polygonilla annoin syötteen NDVI:n laskemiseksi
+Copernicuksesta poimitulla polygonilla annoin syötteen NDVI:n laskemiseksi:
 
 > Laske tämän alueen keskimääräinen NDVI {"type":"Polygon","coordinates":[[[23.757613,60.822344],[23.757205,60.821716],[23.762097,60.820795],[23.762634,60.821685],[23.757613,60.822344]]]}
 
-```
+```python
 import rasterio
 from rasterio.mask import mask
 import geopandas as gpd
@@ -206,11 +214,12 @@ Tämä menetelmä mahdollistaisi esimerkiksi:
 - kasvuston kehityksen seurannan
 - satokarttojen tuottamisen
 
-# 5. Traktorin sijainti- ja polttoainedata
-Tässä jatkettiin harjoituksen 4 traktoriesimerkkiä.
-Harjoituksessa 4 oli alla olevalla ohjelmakoodilla valmisteltu otot Valtran tarjoamasta aineistosta.
+## 5. Traktorin sijainti- ja polttoainedata
 
-```
+Tässä jatkettiin harjoituksen 4 traktoriesimerkkiä.
+Harjoituksessa 4 oli alla olevalla ohjelmakoodilla valmisteltu otot Valtran tarjoamasta aineistosta:
+
+```python
 import pandas as pd
 
 file_path = r"C:\Users\olli3\Downloads\telemetry_cleaned.csv"
@@ -259,9 +268,9 @@ df_fuel.to_csv(outfile_fuel,index=False)
 df_gps.to_csv(outfile_gps,index=False)
 ```
 
-Nämä tiedostot on annettu valmiina GitHubissa ja niiden lukemiseen harjoituksessa 4 oli annettu alla oleva ohjelmakoodi.
+Nämä tiedostot on annettu valmiina GitHubissa ja niiden lukemiseen harjoituksessa 4 oli annettu alla oleva ohjelmakoodi:
 
-```
+```python
 import pandas as pd
 
 df_fuel = pd.read_csv('https://raw.githubusercontent.com/hamk-uas/farmdata/refs/heads/main/2026/assets/tractor_fuel.csv')
@@ -277,9 +286,9 @@ print("")
 print(df_gps.head())
 ```
 
-Aineisto voi sivualisoida piirtämäällä GPS-jäljen pisteitä sekä polttoaineen kulutuksen kertymistä.
+Aineistoa voi visualisoida piirtämällä GPS-jäljen pisteitä sekä polttoaineen kulutuksen kertymistä:
 
-```
+```python
 import matplotlib.pyplot as plt
 
 plt.figure(figsize=(10, 10))
@@ -316,20 +325,20 @@ plt.grid(True)
 plt.show()
 ```
 
-![](assets/Luento5-kuva8.png)
+![](assets/Luento5-Kuva8.png)
 
-![](assets/Luento5-kuva9.png)
+![](assets/Luento5-Kuva9.png)
 
-Varmista, että sinulla on samassa suoritusympäristössä eli työtilassa traktorikoodin kanssa NDMI.tif, joka laskettiin yllä.
+Varmista, että sinulla on samassa suoritusympäristössä eli työtilassa traktorikoodin kanssa `NDMI.tif`, joka laskettiin yllä.
 Nyt voidaan tutkia ajoreittien ja kosteusindeksin yhteyttä.
 
-Prompti
+Prompti:
 
 > lue NDMI.tif tiedoston sisältämä alue georeferensseistä ja etsi jokin traktorin ajoreitti, joka on tällä alueella
 
 Sain ajoreittien pisteet alueelta, mutta en vielä niitä ajoreittejä, jotka ovat kokonaan tällä alueella. Vaatisi, että "ajo" määritellään jotenkin. Esim. sellaiset päivät, joina kaikki traktorin GPS-pisteet ovat rajatulla alueella. Mutta ei se mitään, mennään tällä tiedolla.
 
-```
+```python
 import rasterio
 import pandas as pd
 
@@ -363,9 +372,9 @@ if len(points_in_area) > 0:
     print(points_in_area.head())
 ```
 
-joka tuottaa tulosteen
+joka tuottaa tulosteen:
 
-```
+```text
 NDMI.tif rajat (CRS: EPSG:4326):
 Länsi (min_lon): 23.733515739440918
 Etelä (min_lat): 60.80995538605179
@@ -383,10 +392,10 @@ Löydetty 61230 reittipistettä kyseiseltä alueelta.
 
 Tutkitaan vielä hieman, miten aineistoa voisi käsitellä.
 
-Prompti
+Prompti:
 > rajaa traktorin gps pisteet aikavälille 17.-30.8. ja piirrä sirontakaavio, jossa on esitetty polttoaineen hetkellinen kulutus y-akselilla ja gps-sijainnen perusteella lähin kosteusindeksi x-akselilla
 
-```
+```python
 import rasterio
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -449,4 +458,4 @@ print(f"Analysoitu yhteensä {len(merged_df)} pistettä valitulta aikaväliltä.
 
 ![](assets/Luento5-Kuva10.png)
 
-Harjoitus 5 jatkaa tästä.
+[Harjoitus 5](Harjoitus5.md) jatkaa tästä.

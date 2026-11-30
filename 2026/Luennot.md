@@ -624,6 +624,8 @@ Google ja Microsoft tarjoavat omia palveluita, joiden kautta saa monenlaista dat
 # 5. Luento 25.11.2026
 <!-- Älä muuta luennon otsikkoa, koska siihen syvälinkataan Moodlesta. Lisää lyhyt kuvaus alle! -->
 
+[Täydentävä luentokooste 25.11.2026](TäydentäväLuentokooste20261125.md)
+
 [Viikkotehtävä 5](Harjoitus5.md)
 
 # 6. Luento 2.12.2026
