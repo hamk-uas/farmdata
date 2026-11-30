@@ -1,4 +1,4 @@
-<!-- Translation sync: this file is up to date with the Finnish source 2026/TäydentäväLuentokooste20261125.md as of commit 26f1e932f40d9564b3e7d348d10608318e0d7990. To catch up, translate the changes shown by: git diff 26f1e932f40d9564b3e7d348d10608318e0d7990 HEAD -- 2026/TäydentäväLuentokooste20261125.md (then update the commit hash here). -->
+<!-- Translation sync: this file is up to date with the Finnish source 2026/TäydentäväLuentokooste20261125.md as of commit 5fba83cf710cb24fb7942707d1aacfe2fd80588f. To catch up, translate the changes shown by: git diff 5fba83cf710cb24fb7942707d1aacfe2fd80588f HEAD -- 2026/TäydentäväLuentokooste20261125.md (then update the commit hash here). -->
 # Lecture summary 25.11.2026: Digital images, color channels, hyperspectral imaging, and analyzing satellite data with Python
 
 In this lecture, we explored how digital images are formed, how different color and wavelength bands of satellite images can be examined separately, and how remote sensing data can be utilized in practical agricultural applications. In addition, we practiced using Python to analyze satellite imagery and machine data.

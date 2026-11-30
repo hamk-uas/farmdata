@@ -1,4 +1,4 @@
-<!-- Translation sync: this file is up to date with the Finnish source 2026/Luennot.md as of commit 4c7e9edfb88846eddd01c8e445014e95feb4559c. To catch up, translate the changes shown by: git diff 4c7e9edfb88846eddd01c8e445014e95feb4559c HEAD -- 2026/Luennot.md (then update the commit hash here). -->
+<!-- Translation sync: this file is up to date with the Finnish source 2026/Luennot.md as of commit 5fba83cf710cb24fb7942707d1aacfe2fd80588f. To catch up, translate the changes shown by: git diff 5fba83cf710cb24fb7942707d1aacfe2fd80588f HEAD -- 2026/Luennot.md (then update the commit hash here). -->
 Autumn 2026
 
 © 2026 HAMK Hämeen Ammattikorkeakoulu. Authors: Pirita Rantala, Olli Koskela, Olli Niemitalo
@@ -625,6 +625,8 @@ Google and Microsoft offer their own services that provide access to a wide rang
 
 # 5. Lecture 25.11.2026
 <!-- Do not change the lecture heading, because Moodle deep-links to it! Add a short description below! -->
+
+[Supplementary lecture summary 25.11.2026](SupplementaryLectureSummary20261125.md)
 
 [Weekly exercise 5](Exercise5.md)
 
