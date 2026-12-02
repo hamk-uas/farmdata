@@ -1,4 +1,4 @@
-<!-- Translation sync: this file is up to date with the Finnish source 2026/Luennot.md as of commit 5fba83cf710cb24fb7942707d1aacfe2fd80588f. To catch up, translate the changes shown by: git diff 5fba83cf710cb24fb7942707d1aacfe2fd80588f HEAD -- 2026/Luennot.md (then update the commit hash here). -->
+<!-- Translation sync: this file is up to date with the Finnish source 2026/Luennot.md as of commit ff30439126b33c908e73da956313111013953094. To catch up, translate the changes shown by: git diff ff30439126b33c908e73da956313111013953094 HEAD -- 2026/Luennot.md (then update the commit hash here). -->
 Autumn 2026
 
 © 2026 HAMK Hämeen Ammattikorkeakoulu. Authors: Pirita Rantala, Olli Koskela, Olli Niemitalo
@@ -633,12 +633,22 @@ Google and Microsoft offer their own services that provide access to a wide rang
 # 6. Lecture 2.12.2026
 <!-- Do not change the lecture heading, because Moodle deep-links to it! Add a short description below! -->
 
+We practice for the exam using the [practice questions](PracticeQuestions.md).
+
+If you have any unfinished earlier weekly exercises, you can work on them with help from the teachers.
+
+We begin Weekly exercise 6. Teachers are available to help during the lecture. Groups will present the weekly exercise in the next lecture (see the exercise instructions for details).
+
 [Weekly exercise 6](Exercise6.md)
 
 # 7. Lecture 9.12.2026
 <!-- Do not change the lecture heading, because Moodle deep-links to it! Add a short description below! -->
 
-(No new weekly exercise)
+Students' ~5-minute presentations on their findings from [weekly exercise 6](Exercise6.md) and the Python implementations used to produce them. There is no other planned content in this lecture.
+
+Please give feedback directly to the teachers in Moodle about this module (detailed instructions will be provided in Moodle).
+
+No new weekly exercise.
 
 # After the lecture series
 

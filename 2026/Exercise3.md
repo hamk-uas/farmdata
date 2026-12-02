@@ -1,4 +1,4 @@
-<!-- Translation sync: this file is up to date with the Finnish source 2026/Harjoitus3.md as of commit f42af17ff81dda9d0014cc30f146bdf1191d365c. To catch up, translate the changes shown by: git diff f42af17ff81dda9d0014cc30f146bdf1191d365c HEAD -- 2026/Harjoitus3.md (then update the commit hash here). -->
+<!-- Translation sync: this file is up to date with the Finnish source 2026/Harjoitus3.md as of commit ff30439126b33c908e73da956313111013953094. To catch up, translate the changes shown by: git diff ff30439126b33c908e73da956313111013953094 HEAD -- 2026/Harjoitus3.md (then update the commit hash here). -->
 # Weekly exercise 3
 
 Given in the [lecture on 11.11.2026](Lectures.md#3-lecture-11112026)
