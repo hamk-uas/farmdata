@@ -66,7 +66,7 @@ print(df_fmi.head().to_string())
 
 CSV-tiedoston (`Netatmo_Mustiala_hourly_2024-2026.csv`) käyttäminen riittää täysin tähän tehtävään. Jos olet kiinnostunut kokeilemaan datan hakemista suoraan **Netatmo Weather API -rajapinnasta** (esimerkiksi tuoreimpien mittausten tai vielä tiheämmän `30min`- tai `max`-aikaresoluution hakemiseksi), voit käyttää alla olevaa koodia CSV-tiedoston sijaan. Tämä on **täysin vapaaehtoista**.
 
-**API-avaimet annetaan Moodlessa.** Syötä Moodlesta saamasi avaimet koodin alkuun ennen ajamista.
+**API-avain annetaan Moodlessa.** Syötä Moodlesta saamasi avain koodin alkuun ennen ajamista (älä jaa API-avaimia julkisesti, esim. GitHubissa).
 
 Alla oleva koodi:
 - hakee vain ulkoantureiden mittaukset (lämpötila, ilmankosteus, sademäärä, tuuli ja puuskat) sekä ilmanpaineen — **kahvihuoneen sisäilmamittaukset (sisälämpötila, sisäkosteus, CO₂ ja melu) jätetään pois**,
