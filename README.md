@@ -6,6 +6,20 @@
 Lecture notes link to weekly exercises.\
 Luentomateriaaleissa on linkit viikkotehtäviin.
 
+## Data attribution / Aineistojen lähteet ja lisenssit
+
+### Finnish Meteorological Institute (FMI) / Ilmatieteen laitos
+
+The weather station observation CSV files and FMI-derived plots in [`2026/assets/`](2026/assets/) contain subsets of **Finnish Meteorological Institute Open Data (weather and radiation observations)**, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) ([FMI open data licence](https://en.ilmatieteenlaitos.fi/open-data-licence)):
+
+- `2026/assets/Jokioinen Ilmala_ 1.1.2019 - 31.12.2019.csv`
+- `2026/assets/Jokioinen Ilmala_ 1.1.2020 - 27.10.2026.csv`
+- `2026/assets/Seinäjoki Pelmaa_ 1.1.2020 - 27.10.2026.csv`
+- `2026/assets/Hämeenlinna Katinen 1.1.2022 - 31.12.2023.csv`
+- `2026/assets/fmi_weather.png`, `2026/assets/fmi_radiation.png` (visualizations of FMI Open Data weather and radiation observations)
+
+Kansiossa [`2026/assets/`](2026/assets/) olevat yllä listatut sääasema-aineistot ja kuvaajat perustuvat **Ilmatieteen laitoksen avoimeen dataan (sää- ja säteilyhavainnot)**, joka on lisensoitu [Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssillä ([Ilmatieteen laitoksen avoimen datan lisenssi](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi)). Tiedostot ovat asemakohtaisia poimintoja alkuperäisestä aineistosta.
+
 ## For teachers
 
 ### Linking documents

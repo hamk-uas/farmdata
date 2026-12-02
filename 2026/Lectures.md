@@ -588,7 +588,7 @@ The Finnish Meteorological Institute's **Tuulituhohaukka** service produces inte
 
 ### Weather data
 
-**Historical weather station data from the Finnish Meteorological Institute** at daily and hourly resolution https://en.ilmatieteenlaitos.fi/open-data-manual
+**Historical weather station data from the Finnish Meteorological Institute** at daily and hourly resolution https://en.ilmatieteenlaitos.fi/open-data-manual (Source: Finnish Meteorological Institute Open Data, weather and radiation observations, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 [Notebook](lecture4/fmi_weather_data.ipynb), created mainly with the prompt:
 

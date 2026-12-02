@@ -22,7 +22,7 @@ Harjoituksen tavoitteena on tutustua datatieteen keskeisiin työvaiheisiin:
 Samalla harjoitellaan tekoälyn käyttöä ohjelmointityön tukena. Tekoälyä voidaan hyödyntää esimerkiksi Python-koodin kirjoittamisessa, visualisointien tuottamisessa ja tulosten tulkinnan tukena. Tuotettuja tuloksia ei kuitenkaan tule hyväksyä sellaisinaan, vaan analyysin oikeellisuutta ja johtopäätöksiä on arvioitava kriittisesti.
 
 Sinulle on annettu seuraavat aineistot, joiden lukemiseen on mallikoodit alla:
-1. df_jokioinen: ulkoilman sääasema-aineisto
+1. df_jokioinen: ulkoilman sääasema-aineisto (Lähde: Ilmatieteen laitoksen avoin data, Jokioisten Ilmalan säähavainnot 2019, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fi))
 1. df_barnA, df_barnB, df_barnC ja df_barnD: navetan sisäilmamittauksia eri mittauspisteistä
 1. df_milk: karjan päivittäinen maitotuotos
 

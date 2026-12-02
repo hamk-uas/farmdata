@@ -4,7 +4,7 @@ Annettu [luennolla 4.11.2026](Luennot.md#2-luento-4112026).
 
 Tehtävässä on tarkoitus havainnoillistaa kasvukausia käyttämällä niitä kuvaavia graafeja lämpötilan ja sademäärien kumulatiivisista summista. Nämä kuvaajat havainnollistavat kasvien kokeman sääolosuhteen kertymistä pellolla eri aikoina kasvukautta. Kasvukausi määritellään yhtenäiseksi ajanjaksoksi, jona vuorokauden keskilämpötila pysyy yli +5°C.
 
-Alla oleva koodi lataa GitHub-palvelusta sinne kopioidut Ilmatieteenlaitoksen tuntikohtaiset mittausaineistot ajalta 1.1.2020-27.10.2026 ja mittausasemilta Ilmala Jokioinen (Mustialaa lähin mittausasema) ja Pelmaa Seinäjoella. Ilmatieteenlaitos on lisenssoinut aineiston Creative Commons Nimeä 4.0 Kansainvälinen -lisenssi (CC BY 4.0) -lisenssillä.
+Alla oleva koodi lataa GitHub-palvelusta sinne kopioidut Ilmatieteen laitoksen avoimen datan tuntikohtaiset säähavaintoaineistot ajalta 1.1.2020–27.10.2026 mittausasemilta Jokioinen Ilmala (Mustialaa lähin mittausasema) ja Seinäjoki Pelmaa. Lähde: Ilmatieteen laitoksen avoin data, säähavainnot, [Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fi).
 
 Harjoituksen tavoitteena on harjoitella sääaineiston visualisiontia ja käsittelyä. Tuntikohtaisista mittauslukemista pitää laskea päiväkohtaiset lämpötilojen keskiarvot ja sademäärien summat. Näistä lasketaan kumulatiiviset summat ja piirretään ne kuvaajiksi, josta esimerkki alla eräältä sääasemalta ja vuodelta.
 

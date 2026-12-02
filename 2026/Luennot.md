@@ -586,7 +586,7 @@ Ilmatieteen laitoksen **Tuulituhohaukka-palvelu** tuottaa mielenkiintoisia jatku
 
 ### Säädata
 
-**Ilmatieteen laitoksen historiallinen sääasemadata** päivä- ja tuntitasolla https://en.ilmatieteenlaitos.fi/open-data-manual
+**Ilmatieteen laitoksen historiallinen sääasemadata** päivä- ja tuntitasolla https://en.ilmatieteenlaitos.fi/open-data-manual (Lähde: Ilmatieteen laitoksen avoin data, sää- ja säteilyhavainnot, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fi))
 
 [Työkirja](lecture4/fmi_weather_data.ipynb), tehty pääosin promptilla:
 
@@ -631,12 +631,22 @@ Google ja Microsoft tarjoavat omia palveluita, joiden kautta saa monenlaista dat
 # 6. Luento 2.12.2026
 <!-- Älä muuta luennon otsikkoa, koska siihen syvälinkataan Moodlesta. Lisää lyhyt kuvaus alle! -->
 
+Harjoitellaan kokeeseen [harjoituskysymyksillä](Harjoituskysymykset.md).
+
+Jos aiempia viikkotehtäviä on rästissä, tehdään niitä opettajien avustuksella. 
+
+Aloitetaan viikkotehtävää 6. Opettajilta saa apua luennon aikana. Ryhmät esittävät viikkotehtävän seuraavalla luennolla (tarkemmat ohjeet viikkotehtävässä).
+
 [Viikkotehtävä 6](Harjoitus6.md)
 
 # 7. Luento 9.12.2026
 <!-- Älä muuta luennon otsikkoa, koska siihen syvälinkataan Moodlesta. Lisää lyhyt kuvaus alle! -->
 
-(Ei uutta viikkotehtävää)
+Opiskelijoiden noin 5 minuutin esitykset [viikkotehtävän 6](Harjoitus6.md) havainnoista ja niiden tuottamiseen käytetyistä Python-toteutuksista. Luennolla ei ole muuta suunniteltua sisältöä.
+
+Antakaa Moodlessa palautetta suoraan opettajille tästä osuudesta (Moodleen tulee tarkemmat ohjeet).
+
+Ei uutta viikkotehtävää.
 
 # Luentosarjan jälkeen
 

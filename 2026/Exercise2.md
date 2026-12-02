@@ -5,7 +5,7 @@ Given in the [lecture on 4.11.2026](Lectures.md#2-lecture-4112026).
 
 The purpose of this exercise is to visualize growing seasons using graphs of cumulative temperature and precipitation sums. These graphs illustrate how weather conditions accumulate in the field over time during the growing season. A growing season is defined as a continuous period during which the daily mean temperature remains above +5°C.
 
-The code provided below downloads hourly weather observations from the Finnish Meteorological Institute (FMI) for the period 1 January 2020 – 27 October 2026. The data are hosted on GitHub and originate from two weather stations Ilmala, Jokioinen (the closest weather station to Mustiala) and Pelmaa, Seinäjoki. The Finnish Meteorological Institute has licensed the data under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+The code provided below downloads hourly weather observations from the Finnish Meteorological Institute (FMI) Open Data for the period 1 January 2020 – 27 October 2026. The data are hosted on GitHub as station subsets from Jokioinen Ilmala (the closest weather station to Mustiala) and Seinäjoki Pelmaa. Source: Finnish Meteorological Institute Open Data, weather observations, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 The objective of this exercise is to practice weather data processing and visualization. From the hourly measurements, you will calculate daily mean temperatures and daily precipitation sums. Based on these values, you will calculate cumulative sums and create graphs similar to the example provided for one weather station and one year.
 

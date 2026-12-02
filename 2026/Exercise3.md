@@ -11,7 +11,7 @@ Heat stress in dairy cattle is commonly assessed using the Temperature Humidity 
 
 You are provided with the following datasets (example code for loading the data is provided below):
 
-1. df_jokioinen: outdoor weather station data
+1. df_jokioinen: outdoor weather station data (Source: Finnish Meteorological Institute Open Data, Jokioinen Ilmala weather observations 2019, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 1. df_barnA, df_barnB, df_barnC, and df_barnD: indoor barn environmental measurements collected at different sensor locations
 1. df_milk: daily herd milk yield data
 
